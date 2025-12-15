@@ -1,0 +1,8 @@
+# Relay listen address
+listen_addr = "0.0.0.0:51820"
+
+# 32-byte AES key as hex (64 hex chars)
+aes_key = "1111111111111111111111111111111111111111111111111111111111111111"
+
+# 16-byte session id as hex (32 hex chars)
+session_id = "22222222222222222222222222222222"

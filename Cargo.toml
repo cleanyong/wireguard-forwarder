@@ -1,0 +1,10 @@
+[package]
+name = "wireguard-forwarder-server"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+aes-gcm = "0.10"
+rand = "0.9.2"
+anyhow = "1"
